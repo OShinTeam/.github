@@ -100,7 +100,7 @@
 3. 🔨 进行开发并提交更改
 4. 📝 提交 Pull Request
 
-> 💬 如需加入开发讨论，请联系 Telegram 群组：[@OShinTeam_Chat)](https://t.me/OShinTeam_Chat)
+> 💬 如需加入开发讨论，请联系 Telegram 群组：[@OShinTeam_Chat](https://t.me/OShinTeam_Chat)
 
 ---
 
