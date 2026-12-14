@@ -6,7 +6,7 @@
 
 <div align="center">
 
-![OShinTeam Banner](../banner.webp)
+![OShinTeam Banner](../banner.svg)
 
 ### 下一代桌面客户端 | Next-Generation Desktop Client
 
